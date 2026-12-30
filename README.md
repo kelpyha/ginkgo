@@ -4,6 +4,19 @@
 
 A temporary bin for screenshots and other short-lived files on macOS. Drop them on a ginkgo leaf in the corner of your screen, and pick them up again when you need them.
 
+<table align="center">
+  <tr>
+    <td><img src="docs/grab.png" alt="The empty ginkgo leaf in the top-left corner, reading Drop files here" width="270"></td>
+    <td><img src="docs/open.png" alt="The leaf holding four files, with Clear and Drag all buttons" width="270"></td>
+    <td><img src="docs/tucked.png" alt="The leaf tucked into the corner, showing only its edge and a count of 4" width="270"></td>
+  </tr>
+  <tr>
+    <td align="center">Press ⌘G mid-drag and drop</td>
+    <td align="center">Hover to take files back</td>
+    <td align="center">Tucked away, still holding</td>
+  </tr>
+</table>
+
 ## Install
 
 1. Download `Ginkgo-1.0.dmg` from the [latest release](../../releases/latest).
